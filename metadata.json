@@ -1,0 +1,7 @@
+{
+  "name": "SweetSuccess: The Candy Task Master",
+  "description": "A playful and engaging todo app for children where completing tasks earns virtual sweets. Features a 'Double or Half' risk game to multiply rewards and a friendly AI 'Sweet Spirit' to motivate and suggest fun challenges.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
